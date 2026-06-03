@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTURO-TECK - Tecnologia de Ponta Futurista</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-text">FUTURO-TECK</span>
+                <span class="logo-glow"></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">HOME</a></li>
+                <li><a href="#" class="nav-link">PRODUTOS</a></li>
+                <li><a href="#" class="nav-link">SOBRE</a></li>
+                <li><a href="#" class="nav-link">CONTATO</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar produtos...">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="cart-btn">
+                    🛒 <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">O FUTURO CHEGOU</h1>
+            <p class="hero-subtitle">Tecnologia de ponta para revolucionar seu estilo de vida</p>
+            <button class="btn-hero">EXPLORAR AGORA</button>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <h2 class="section-title">PRODUTOS REVOLUCIONÁRIOS</h2>
+        <div class="products-grid">
+            
+            <!-- Produto 1: Aero-Rider Hoverbike -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <div class="product-image hoverbike">
+                        <div class="hoverbike-body">
+                            <div class="hoverbike-frame"></div>
+                            <div class="hoverbike-seat"></div>
+                            <div class="hoverbike-propulsor left"></div>
+                            <div class="hoverbike-propulsor right"></div>
+                            <div class="hoverbike-glow"></div>
+                        </div>
+                    </div>
+                    <div class="product-label neon-label">AERO-RIDER</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Aero-Rider Hoverbike</h3>
+                    <p class="product-desc">Motocicleta voadora com propulsores antigravidade</p>
+                    <div class="product-price">
+                        <span class="price">₹ 2.499</span>
+                        <span class="currency-tag">CREDITS</span>
+                    </div>
+                    <div class="product-specs">
+                        <span class="spec">⚡ 500 KM/H</span>
+                        <span class="spec">🔋 50H Autonomia</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('Aero-Rider Hoverbike', 2499)">
+                        ADICIONAR AO CARRINHO
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produto 2: Neural-Dive VR Helmet -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <div class="product-image vr-helmet">
+                        <div class="helmet-body">
+                            <div class="helmet-visor"></div>
+                            <div class="helmet-interface-light left"></div>
+                            <div class="helmet-interface-light right"></div>
+                            <div class="helmet-crown"></div>
+                            <div class="helmet-glow"></div>
+                        </div>
+                    </div>
+                    <div class="product-label neural-label">NEURAL-DIVE</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Neural-Dive VR Helmet</h3>
+                    <p class="product-desc">Realidade virtual imersiva Full-Dive</p>
+                    <div class="product-price">
+                        <span class="price">₹ 1.899</span>
+                        <span class="currency-tag">CREDITS</span>
+                    </div>
+                    <div class="product-specs">
+                        <span class="spec">👁️ 8K VISUAL</span>
+                        <span class="spec">🧠 IA NEURAL</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('Neural-Dive VR Helmet', 1899)">
+                        ADICIONAR AO CARRINHO
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produto 3: Guarda-Roupa Inteligente -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <div class="product-image smart-wardrobe">
+                        <div class="wardrobe-frame">
+                            <div class="wardrobe-glass"></div>
+                            <div class="wardrobe-interior">
+                                <div class="clothing-item item-1"></div>
+                                <div class="clothing-item item-2"></div>
+                                <div class="clothing-item item-3"></div>
+                                <div class="robotic-arm"></div>
+                            </div>
+                            <div class="holographic-interface"></div>
+                        </div>
+                    </div>
+                    <div class="product-label wardrobe-label">AUTOESTILISTA</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Guarda-Roupa Inteligente</h3>
+                    <p class="product-desc">Sistema automático de estilo com IA</p>
+                    <div class="product-price">
+                        <span class="price">₹ 3.299</span>
+                        <span class="currency-tag">CREDITS</span>
+                    </div>
+                    <div class="product-specs">
+                        <span class="spec">👗 UNISSEX</span>
+                        <span class="spec">🤖 AUTÔMATO</span>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart('Guarda-Roupa Inteligente', 3299)">
+                        ADICIONAR AO CARRINHO
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">POR QUE FUTURO-TECK?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Tecnologia de Ponta</h3>
+                <p>Produtos desenvolvidos com a mais avançada tecnologia disponível</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Segurança Neural</h3>
+                <p>Proteção quântica de dados e criptografia avançada</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Entrega Instantânea</h3>
+                <p>Drones autônomos para entrega em até 2 horas</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💎</div>
+                <h3>Qualidade Premium</h3>
+                <p>Garantia vitalícia em todos os produtos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <h2>CONECTE-SE AO FUTURO</h2>
+        <p>Receba atualizações sobre novos produtos e ofertas exclusivas</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Digite seu e-mail..." required>
+            <button class="btn-subscribe">INSCREVER</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FUTURO-TECK</h4>
+                <p>Revolucionando o futuro, um produto por vez</p>
+            </div>
+            <div class="footer-section">
+                <h4>LINKS RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Serviço</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>REDES SOCIAIS</h4>
+                <div class="social-links">
+                    <a href="#">𝕏</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Discord</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FUTURO-TECK. Todos os direitos reservados. | Design futurista em modo escuro</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
